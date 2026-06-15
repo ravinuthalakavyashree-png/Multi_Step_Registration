@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1779789482088,
+    "createdAt": "2026-05-26T09:58:02.088Z",
+    "firstName": "KAVYA",
+    "lastName": "RAVINUTHALA",
+    "email": "ravinuthalakavyashree@gmail.com",
+    "dateOfBirth": "2207-10-31",
+    "phone": "7675534224",
+    "address": "123colony",
+    "city": "kvl",
+    "state": "ap",
+    "zipCode": "12456",
+    "newsletter": true,
+    "notifications": true,
+    "preferences": "Music, Movies, Sports, Technology, Travel"
+  }
+]

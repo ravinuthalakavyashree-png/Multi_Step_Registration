@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#6653bb"/>
+      <stop offset="0.32" stop-color="#ba76ca"/>
+      <stop offset="0.62" stop-color="#f5a3c2"/>
+      <stop offset="1" stop-color="#ffd889"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="86%" cy="74%" r="42%">
+      <stop offset="0" stop-color="#fff1a8" stop-opacity="0.98"/>
+      <stop offset="0.46" stop-color="#ffc5db" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7b58b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rainbow" x1="0.13" x2="0.9" y1="0.76" y2="0.18">
+      <stop offset="0" stop-color="#ff85c7" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#ff8fc9" stop-opacity="0.82"/>
+      <stop offset="0.24" stop-color="#ffd776" stop-opacity="0.85"/>
+      <stop offset="0.38" stop-color="#aef28d" stop-opacity="0.88"/>
+      <stop offset="0.52" stop-color="#7de8ff" stop-opacity="0.88"/>
+      <stop offset="0.68" stop-color="#a38dff" stop-opacity="0.84"/>
+      <stop offset="0.83" stop-color="#ff9dd8" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#ff9dd8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <g opacity="0.38" filter="url(#softBlur)">
+    <path d="M-60 230c120-70 190-38 300-35 122 4 184-93 310-50 95 33 133 105 248 95 136-12 194-87 332-34 83 31 124 79 166 128v150H-60z" fill="#8b6ec8"/>
+    <path d="M-40 315c92-48 157-23 244-31 100-8 132-72 247-48 93 19 139 74 251 56 128-20 178-70 294-33 84 26 142 76 244 91v148H-40z" fill="#eda6cd"/>
+  </g>
+
+  <path d="M158 362C356 133 689 72 1062 158" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="34" stroke-linecap="round" filter="url(#softBlur)"/>
+  <path d="M158 362C356 133 689 72 1062 158" fill="none" stroke="url(#rainbow)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M156 382C360 168 681 111 1038 194" fill="none" stroke="#fff7ba" stroke-opacity="0.22" stroke-width="7" stroke-linecap="round"/>
+
+  <g opacity="0.6">
+    <circle cx="88" cy="86" r="2" fill="#fff"/>
+    <circle cx="198" cy="62" r="2.4" fill="#fff"/>
+    <circle cx="318" cy="118" r="1.8" fill="#fff"/>
+    <circle cx="496" cy="74" r="2.3" fill="#fff"/>
+    <circle cx="622" cy="112" r="1.7" fill="#fff"/>
+    <circle cx="740" cy="62" r="2.2" fill="#fff"/>
+    <circle cx="898" cy="108" r="2" fill="#fff"/>
+    <circle cx="1048" cy="78" r="1.8" fill="#fff"/>
+    <circle cx="1116" cy="148" r="2.5" fill="#fff"/>
+    <circle cx="258" cy="178" r="1.7" fill="#fff"/>
+    <circle cx="580" cy="182" r="2" fill="#fff"/>
+    <circle cx="958" cy="220" r="1.8" fill="#fff"/>
+  </g>
+
+  <g opacity="0.74" filter="url(#softBlur)">
+    <path d="M-80 574c142-62 260-58 396-28 130 29 240 20 370-20 180-55 344-36 594 36v145H-80z" fill="#ffd2de"/>
+    <path d="M-70 612c170-46 330-38 478-12 164 29 300 26 446-8 166-39 292-27 426 16v92H-70z" fill="#f7b4d8"/>
+    <path d="M-70 646c184-25 338-18 506-7 150 10 304 8 452-14 162-23 290-18 392 9v66H-70z" fill="#c9b6f4" opacity="0.55"/>
+  </g>
+</svg>
